@@ -1,0 +1,1 @@
+![Taka Taka](https://github.com/takataka/takataka.github.io/blob/master/takataka.jpg)
